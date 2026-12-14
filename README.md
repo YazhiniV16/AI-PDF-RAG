@@ -27,6 +27,14 @@ The application uses a RAG pipeline to retrieve relevant document content before
 - **Suggested Questions:** Use predefined questions to explore document content.
 - **Chat History:** Maintain conversation history for individual documents during the application session.
 
+##Screenshots
+
+![Application Dashboard](Screenshots/Application_Dashboard.png)
+![Application Dashboard](Screenshots/Uploaded_Documents.png)
+![Application Dashboard](Screenshots/Questioning&Answering.png)
+![Application Dashboard](Screenshots/Document_Generation.png)
+
+
 ## 🛠️ Technology Stack
 
 | Category | Technologies |
